@@ -18,7 +18,7 @@ with st.sidebar:
     folder = st.text_input("Folder path", help="Leave blank to check the repository root.")
 
 # Add GITHUB_TOKEN to Streamlit Secrets; don't put the token in this code.
-token = st.secrets[""]
+token = st.secrets["GITHUB_TOKEN"]
 
 
 @st.fragment(run_every="60s")
